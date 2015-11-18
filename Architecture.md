@@ -1,0 +1,1 @@
+http://www.openmindedinnovations.com/blogs/3-ways-to-integrate-ruby-on-rails-react-flux
