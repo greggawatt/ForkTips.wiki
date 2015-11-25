@@ -1,6 +1,10 @@
 For the simple MVP:
 
 Recipes consist of:
+ * Picture
+ * Title
+ * Description
+ * Preheat temp, if needed
  * Ingredients List
   * Ingredient (title, amount)
  * Steps
