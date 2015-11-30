@@ -1,7 +1,8 @@
 For the simple MVP:
 
 Recipes consist of:
- *info box
+
+ * info box
   * Picture
   * Title
   * Description (expandable)
