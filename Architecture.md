@@ -1,16 +1,18 @@
 For the simple MVP:
 
 Recipes consist of:
+*info box
  * Picture
  * Title
- * Description
+ * Description (expandable)
  * Preheat temp, if needed
- * Ingredients List
+* Ingredients List
   * Ingredient (title, amount)
- * Steps
-  * Step
-    * Ingredient(s)
-    * Directions (Time, text)
+* Steps
+ * Step
+  * Directions (Time, text)
+  * Ingredient(s)
+    
 
 
 http://www.openmindedinnovations.com/blogs/3-ways-to-integrate-ruby-on-rails-react-flux
