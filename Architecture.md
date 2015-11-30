@@ -6,9 +6,9 @@ Recipes consist of:
   * Picture
   * Title
   * Description (expandable)
-  * Preheat temp, if needed
  * Ingredients List
    * Ingredient (title, amount)
+ * Preheat temp, if needed
  * Steps
   * Step
    + Directions (Time, text)
