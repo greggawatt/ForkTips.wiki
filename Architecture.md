@@ -11,8 +11,8 @@ Recipes consist of:
    * Ingredient (title, amount)
  * Steps
   * Step
-   * Directions (Time, text)
-   * Ingredient(s)
+   + Directions (Time, text)
+   + Ingredient(s)
     
 
 
